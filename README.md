@@ -9,10 +9,10 @@ Full-stack developer in Setúbal, Portugal. I build web apps end to end: React a
 | Project | What it is | Built with |
 | --- | --- | --- |
 | **[ShopKit](https://hussainjuned.com/projects/shopkit)** | A reusable e-commerce platform running two live client shops from one codebase: [ZenTex](https://zentex.trade/en) (Bangladesh) and Dubai Elegance (UK). Mobile-first admin, database-enforced roles, atomic stock reservation, 450+ automated tests, self-hosted with automatic deploys and rollback. | Next.js · TypeScript · PostgreSQL (Supabase) · Docker |
-| **[News platform](https://hussainjuned.com/projects/the-news)** | A Bangla news site for the Bangladeshi community in Portugal: fast server-rendered public pages and a React admin for editors. [Live demo](https://news.hussainjuned.com) | Laravel · React · Inertia.js · MySQL |
+| **[Dispatch](https://hussainjuned.com/projects/dispatch)** | An open-source newsroom: editors draft, schedule and publish in a React admin, readers get a fast server-rendered paper. A public demo lets anyone try the admin; 58 tests, CI and automatic deploys. [Live demo](https://dispatch.hussainjuned.com) · [Source](https://github.com/HussainJuned/dispatch) | Laravel · React · Inertia.js · MariaDB |
 | **[Portfolio](https://hussainjuned.com)** | My site, with its own content API and admin. [Source](https://github.com/HussainJuned/portfolio2026) | React · TypeScript · Express · SQLite |
 
-The code for client projects is private; the write-ups on my portfolio explain how they're built.
+The code for client projects (ShopKit) is private; the write-up on my portfolio explains how it's built. Dispatch and the portfolio are open source.
 
 #### Tech I work with
 
