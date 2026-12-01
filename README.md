@@ -2,7 +2,7 @@
 
 Full-stack developer in Setúbal, Portugal. I build web apps end to end: React and Next.js frontends, PHP/Laravel and Node.js backends, PostgreSQL and MySQL databases, and the Linux servers and CI/CD pipelines they run on. M.Sc. in Computer and Systems Science, Stockholm University.
 
-**Open to full-time developer roles, and happy to relocate.**
+**Open to full-time developer roles. Authorised to work in Portugal, and happy to relocate.**
 
 #### What I've built
 
